@@ -1,0 +1,15 @@
+.DS_Store
+Thumbs.db
+node_modules/
+.env
+.env.*
+
+# Local editorial records and generated archives are not public source.
+CONTENT-NOTES.md
+VERIFICATION.md
+DEPLOYMENT.md
+BRAND.md
+*.zip
+# Superseded logo explorations; current assets use logo*.svg below.
+site/viruvi-logo.svg
+site/logo-reversed-icon.svg

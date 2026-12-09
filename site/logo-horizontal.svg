@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 88" role="img" aria-label="Viruvi"><g transform="translate(3 3) scale(.4)"><g transform="translate(-371 -118)">
+<path fill="#0b263c" d="M371 140H465L496 200 484 223 453 161H407L464 272 535 140H571L465 316Z"/>
+<path fill="#2255ae" d="M472 316 499 267 527 316Z M504 257 518 232 537 272 559 231 579 231 535 316Z M520 226 535 201 550 207 533 251Z"/>
+<g fill="none" stroke="#2255ae" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path d="M538 269 574 229 598 199"/><path d="M518 232 549 202"/></g>
+<g fill="none" stroke="#0ea5cc" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path d="M551 177 571 171 594 131"/><path d="M571 171 589 159 616 157"/></g>
+<g fill="#ffffff" stroke-width="7"><circle cx="549" cy="202" r="10" stroke="#2255ae"/><circle cx="574" cy="229" r="10" stroke="#2255ae"/><circle cx="598" cy="199" r="10" stroke="#2255ae"/><circle cx="594" cy="131" r="9" stroke="#0ea5cc"/><circle cx="616" cy="157" r="9" stroke="#0ea5cc"/></g>
+<path fill="#0ea5cc" d="M574 149 581 167 598 176 580 182 572 200 566 182 550 176 566 169Z"/>
+</g></g><g transform="translate(126 27) scale(.68)" fill="#0b263c"><path d="M0 0H18L41 57 65 0H83L48 80H34Z"/><path d="M98 13 116 0V80H98Z"/><path fill-rule="evenodd" d="M137 0H177C200 0 212 10 212 27 212 40 205 49 192 53L216 80H193L171 55H155V80H137ZM155 16V40H176C188 40 194 36 194 28S188 16 176 16Z"/><path d="M230 13 248 0V47C248 61 254 67 268 67S288 61 288 47V0H306V47C306 71 293 83 268 83S230 71 230 47Z"/><path d="M322 0H340L363 57 387 0H405L370 80H356Z"/><path d="M420 13 438 0V80H420Z"/></g></svg>
